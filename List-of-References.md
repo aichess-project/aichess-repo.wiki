@@ -4,3 +4,4 @@
 * [python-chess]: python-chess is a chess library for Python, with move generation, move validation, and support for common formats.(https://python-chess.readthedocs.io/en/latest/)
 * [NG 2023]: Classifying Images of Hand Signs (https://cs230.stanford.edu/blog/handsigns/)
 * [Bitboards]: Bitboards in Stockfish (https://github.com/official-stockfish/Stockfish)
+* [FEN]: Forsyth-Edwards-Notation, which is a standard notation for describing a particular board position of a chess game (https://en.wikipedia.org/wiki/Forsyth%E2%80%93Edwards_Notation)
