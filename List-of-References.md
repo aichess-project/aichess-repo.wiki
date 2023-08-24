@@ -1,0 +1,6 @@
+* [Stöckl2022]: Writing a chess Program in one hour with chatGPT (https://medium.com/datadriveninvestor/writing-a-chess-program-in-one-hour-with-chatgpt-67e7ec56ba5d)
+* [chatGPT]: Open AI Chatbot (https://chat.openai.com/)
+* [Bard]: Google AI Chatbot (https://bard.google.com/)
+* [python-chess]: python-chess is a chess library for Python, with move generation, move validation, and support for common formats.(https://python-chess.readthedocs.io/en/latest/)
+* [NG 2023]: Classifying Images of Hand Signs (https://cs230.stanford.edu/blog/handsigns/)
+* [Bitboards]: Bitboards in Stockfish (https://github.com/official-stockfish/Stockfish)
