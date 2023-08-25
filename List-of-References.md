@@ -5,3 +5,4 @@
 * [NG 2023]: Classifying Images of Hand Signs (https://cs230.stanford.edu/blog/handsigns/)
 * [Bitboards]: Bitboards in Stockfish (https://github.com/official-stockfish/Stockfish)
 * [FEN]: Forsyth-Edwards-Notation, which is a standard notation for describing a particular board position of a chess game (https://en.wikipedia.org/wiki/Forsyth%E2%80%93Edwards_Notation)
+* [FENVIEWER]: Tool for getting the FEN String of a Chess Board Position (https://www.dailychess.com/chess/chess-fen-viewer.php)
